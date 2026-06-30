@@ -14,7 +14,7 @@ I don't have to take it seriously, I'm just interested in tracking my time
 
 <a href="https://wakatime.com/@018d551d-ea79-4bb8-9ea2-5f154fa99c60"><img src="https://wakatime.com/badge/user/018d551d-ea79-4bb8-9ea2-5f154fa99c60.svg" alt="Total time coded since Jan 29 2024" /></a> <br>
 
-[![xprvtt's WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=xprvtt)](https://github.com/anuraghazra/github-readme-stats)
+[![Alan's WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime?username=xprvtt&langs_count=6)](https://wakatime.com/@alan)
 
 <!---
 <h2>Top Langs<h2>
